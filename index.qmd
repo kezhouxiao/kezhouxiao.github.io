@@ -1,6 +1,6 @@
 ---
 title: "Kezhou Xiao [肖可舟]{.name-zh}"
-pagetitle: "Kezhou Xiao 肖可舟 – Kezhou Xiao"
+pagetitle: "Kezhou Xiao 肖可舟"
 toc: true
 ---
 
