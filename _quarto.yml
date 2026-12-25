@@ -26,7 +26,6 @@ format:
       - ink-celadon.scss
     toc: true
     include-in-header: analytics.html
-    pagetitle: "{{< meta title >}} – Kezhou Xiao"
     description-meta: "Research on China's political economy, state-business relations, cadre policy, and party-state transformation"
     author-meta: "Kezhou Xiao"
 

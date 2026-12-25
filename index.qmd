@@ -1,10 +1,11 @@
 ---
 title: "Kezhou Xiao [肖可舟]{.name-zh}"
+pagetitle: "Kezhou Xiao 肖可舟 – Kezhou Xiao"
 toc: true
 ---
 
 ::: {.hero}
-![](profile.jpg)
+![](profile.jpg){alt="Portrait of Kezhou Xiao"}
 
 ::: {.hero-text}
 [Research Assistant Professor, Institute of Guangdong, Hong Kong, Macau Development Studies, Sun Yat-sen University, Guangzhou, China.]{.identity}
@@ -29,10 +30,10 @@ My research mainly examines the political economy of China's reform and developm
 
 ## Monograph
 
-![](book_cover.png){.book-cover}
+![](book_cover.png){.book-cover alt="Cover of Marketization and Party-State Transformation (Routledge, 2026)"}
 
 [Marketization and Party-State Transformation: How the Communist Party of China Outmaneuvered the Washington Consensus]{.book-title}
-[London and New York: Routledge, 2026 — [Available now](https://www.routledge.com/Marketization-and-Party-State-Transformation-How-the-Communist-Party-of-China-Outmaneuvered-the-Washington-Consensus/Xiao/p/book/9781041413196) · Featured in [China Books Review](https://chinabooksreview.com/upcoming-china-books/)]{.book-status}
+[London and New York: Routledge, 2026 — [Available now](https://www.routledge.com/Marketization-and-Party-State-Transformation-How-the-Communist-Party-of-China-Outmaneuvered-the-Washington-Consensus/Xiao/p/book/9781041413196) · Featured in [China Books Review](https://chinabooksreview.com/recent-china-books/)]{.book-status}
 
 When the Berlin Wall fell in 1989, the Communist Party of China faced terminal crisis — yet it averted collapse and engineered history's most dramatic economic ascent by rejecting Washington's prescriptions for liberal democratic transition and transforming the party-state into a Socialist Developmental State.
 
@@ -45,7 +46,7 @@ The book will appeal to scholars and students of comparative political economy, 
 <details class="presentations" open>
 <summary>Presentations (8)</summary>
 <div class="presentation-body">
-Sun Yat-sen University (2022/12) · Nanjing University (2023/5) · South China Normal University (2023/6) · Fudan University (2023/10) · Xiamen University (2023/11) · International Economic Association World Congress in Colombia (2023/12) · Shanghai Jiaotong University (2026/4) · **International Economic Association World Congress in Serbia (2026/6)** — [book presentation](https://ygafz.sysu.edu.cn/article/2234)
+Sun Yat-sen University (2022/12) · Nanjing University (2023/5) · South China Normal University (2023/6) · Fudan University (2023/10) · Xiamen University (2023/11) · International Economic Association World Congress in Colombia (2023/12) · Shanghai Jiaotong University (2026/4) · International Economic Association World Congress in Serbia (2026/6) — [book presentation](https://ygafz.sysu.edu.cn/article/2234)
 </div>
 </details>
 
@@ -79,7 +80,7 @@ YES Meeting at Jinan University (2024/11) · China Society of World Economics (2
 ## Publications
 
 [[Regularized National Congresses and Political Business Cycle: Institutionalized Economic Volatility in China](https://doi.org/10.1016/j.ecosys.2026.101396)]{.paper-title} (with Yulong Liu)
-[*Economic Systems*, Online First (2026)]{.journal-line}
+[*Economic Systems* 50.4 (2026): 101396]{.journal-line}
 
 [[Becoming global billionaires from mainland China: 2004–2018](https://doi.org/10.1007/s11187-023-00782-2)]{.paper-title}
 [*Small Business Economics* 62.2 (2024): 753-773]{.journal-line}
