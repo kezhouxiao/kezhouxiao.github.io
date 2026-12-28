@@ -1,6 +1,41 @@
 ---
 title: "Monograph"
-pagetitle: "Monograph – Kezhou Xiao"
+pagetitle: "Marketization and Party-State Transformation (Routledge, 2026)"
+description-meta: "Kezhou Xiao's Marketization and Party-State Transformation (Routledge, 2026) shows how the Communist Party of China outmaneuvered the Washington Consensus through cadre policy."
+open-graph:
+  description: "Kezhou Xiao's Marketization and Party-State Transformation (Routledge, 2026) shows how the Communist Party of China outmaneuvered the Washington Consensus through cadre policy."
+twitter-card:
+  description: "Kezhou Xiao's Marketization and Party-State Transformation (Routledge, 2026) shows how the Communist Party of China outmaneuvered the Washington Consensus through cadre policy."
+image: book_cover.png
+image-alt: "Cover of Marketization and Party-State Transformation (Routledge, 2026)"
+include-in-header:
+  - text: |
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Book",
+        "name": "Marketization and Party-State Transformation: How the Communist Party of China Outmaneuvered the Washington Consensus",
+        "author": {
+          "@type": "Person",
+          "name": "Kezhou Xiao",
+          "alternateName": "肖可舟",
+          "url": "https://kezhouxiao.github.io/",
+          "affiliation": {"@type": "Organization", "name": "Sun Yat-sen University"}
+        },
+        "publisher": {"@type": "Organization", "name": "Routledge"},
+        "datePublished": "2026",
+        "inLanguage": "en",
+        "numberOfPages": 290,
+        "image": "https://kezhouxiao.github.io/book_cover.png",
+        "url": "https://kezhouxiao.github.io/book-project.html",
+        "sameAs": "https://www.routledge.com/Marketization-and-Party-State-Transformation-How-the-Communist-Party-of-China-Outmaneuvered-the-Washington-Consensus/Xiao/p/book/9781041413196",
+        "about": ["Chinese political economy", "Communist Party of China", "Washington Consensus", "cadre policy", "developmental state"],
+        "workExample": [
+          {"@type": "Book", "bookFormat": "https://schema.org/Hardcover", "isbn": "9781041413196"},
+          {"@type": "Book", "bookFormat": "https://schema.org/EBook", "isbn": "9781042027071"}
+        ]
+      }
+      </script>
 ---
 
 ## Marketization and Party-State Transformation: How the Communist Party of China Outmaneuvered the Washington Consensus

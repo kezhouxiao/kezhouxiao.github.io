@@ -8,6 +8,9 @@ website:
   title: "Kezhou Xiao"
   description: "Research on China's political economy, state-business relations, cadre policy, and party-state transformation by Kezhou Xiao, Research Assistant Professor at Sun Yat-sen University"
   site-url: "https://kezhouxiao.github.io"
+  open-graph: true
+  twitter-card: true
+  image: profile.jpg
   navbar:
     left:
       - href: index.qmd
