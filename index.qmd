@@ -35,7 +35,7 @@ My research mainly examines the political economy of China's reform and developm
 ![](book_cover.png){.book-cover alt="Cover of Marketization and Party-State Transformation (Routledge, 2026)"}
 
 [Marketization and Party-State Transformation: How the Communist Party of China Outmaneuvered the Washington Consensus]{.book-title}
-[London and New York: Routledge, 2026 — [Available now](https://www.routledge.com/Marketization-and-Party-State-Transformation-How-the-Communist-Party-of-China-Outmaneuvered-the-Washington-Consensus/Xiao/p/book/9781041413196) · Featured in [China Books Review](https://chinabooksreview.com/recent-china-books/)]{.book-status}
+[London and New York: Routledge, 2026 (©2027) — [Available now](https://www.routledge.com/Marketization-and-Party-State-Transformation-How-the-Communist-Party-of-China-Outmaneuvered-the-Washington-Consensus/Xiao/p/book/9781041413196) · Featured in [China Books Review](https://chinabooksreview.com/recent-china-books/)]{.book-status}
 
 When the Berlin Wall fell in 1989, the Communist Party of China faced terminal crisis — yet it averted collapse and engineered history's most dramatic economic ascent by rejecting Washington's prescriptions for liberal democratic transition and transforming the party-state into a Socialist Developmental State.
 
@@ -48,15 +48,15 @@ The book will appeal to scholars and students of comparative political economy, 
 <details class="presentations" open>
 <summary>Presentations (8)</summary>
 <div class="presentation-body">
-Sun Yat-sen University (2022/12) · Nanjing University (2023/5) · South China Normal University (2023/6) · Fudan University (2023/10) · Xiamen University (2023/11) · International Economic Association World Congress in Colombia (2023/12) · Shanghai Jiaotong University (2026/4) · International Economic Association World Congress in Serbia (2026/6) — [book presentation](https://ygafz.sysu.edu.cn/article/2234)
+Sun Yat-sen University (2022/11) · Cambridge Chinese Migration Studies Group, online (2022/12) · Nanjing University (2023/5) · South China Normal University (2023/6) · Fudan University (2023/10) · Guangdong University of Foreign Studies (2023/11) · Shanghai Jiaotong University (2026/4) · International Economic Association World Congress in Serbia (2026/6) — [book presentation](https://ygafz.sysu.edu.cn/article/2234)
 </div>
 </details>
 
 ## Working Papers
 
-[From Revolutionaries to Technocrats: How Four Modernizations of Cadres Drove China's Market Transition]{.paper-title}
+[Retiring the Revolutionaries: The Four Modernizations of Cadres and China's Market Transition]{.paper-title} (with Zhenda Xie)
 
-[Defying the Washington Consensus: the Socialist Big Push and the Making of China's Developmental State]{.paper-title}
+[Red and Expert: Cadre Selection and the State–Market Foundations of China's Big Push]{.paper-title}
 
 [[Stimulus versus Market: How China's 2008 Rescue Package Polarized Firm Dynamics and Altered Privatization](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6913454)]{.paper-title} (with Liuqin Zhang and Yasheng Zhang)
 
@@ -76,13 +76,20 @@ YES Meeting at Jinan University (2024/11) · China Society of World Economics (2
 </div>
 </details>
 
-[Capacity, Not Desperation: Rethinking China's PPP Boom-Bust Cycle]{.paper-title}
+[When Campaign-Style Governance Meets Capacity Constraints: Evidence from China's PPP Cycle]{.paper-title}
 [Working Paper]{.journal-line}
 
 ## Publications
 
 [[Regularized National Congresses and Political Business Cycle: Institutionalized Economic Volatility in China](https://doi.org/10.1016/j.ecosys.2026.101396)]{.paper-title} (with Yulong Liu)
 [*Economic Systems* 50.4 (2026): 101396]{.journal-line}
+
+<details class="presentations">
+<summary>Presentations (1)</summary>
+<div class="presentation-body">
+Xi'an Jiaotong-Liverpool University (2025/4)
+</div>
+</details>
 
 [[Becoming global billionaires from mainland China: 2004–2018](https://doi.org/10.1007/s11187-023-00782-2)]{.paper-title}
 [*Small Business Economics* 62.2 (2024): 753-773]{.journal-line}
